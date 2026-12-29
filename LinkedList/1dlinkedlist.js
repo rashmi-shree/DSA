@@ -99,10 +99,6 @@ class LinkedList {
     }
 }
 
-const ll = new LinkedList()
-ll.addFirst(5)
-ll.addFirst(4)
-ll.addFirst(3)
-ll.addFirst(2)
-ll.addFirst(1)
-console.log(ll.print());
+
+
+module.exports = LinkedList
